@@ -37,3 +37,4 @@
 | [미로 탈출](problems/maze-escape.md) | 이코테 Ch5 | 최소 칸 수 + 이동 비용 같음 → BFS | 정답 (책 풀이 방식) | 2026-11-05 |
 | [연결 요소의 개수 구하기](problems/connected-components.md) ❌ | Do it! / 백준 11724 | 이어진 묶음 수 → 안 간 노드에서 DFS 시작 횟수, 인접 리스트 | 논리 정답, `sys.setrecursionlimit` 추가 (책 풀이 방식) | 2026-11-27 |
 | [신기한 소수 찾기](problems/special-prime.md) ❌ | Do it! / 백준 2023 | 앞자리부터 모두 소수 → 한 자리씩 붙이는 DFS + 가지치기, 소수 판별 √n | `return True`를 for 밖으로 + √n (책 풀이 방식) | 2026-11-30 |
+| [친구 관계 파악하기](problems/abcde.md) | Do it! / 백준 13023 | 5명이 한 줄로 → 길이 5 경로 → 백트래킹 DFS (`visited` 되돌리기) | 정답 (책 풀이 방식) | 2026-12-01 |
