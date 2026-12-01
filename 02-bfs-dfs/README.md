@@ -38,3 +38,4 @@
 | [연결 요소의 개수 구하기](problems/connected-components.md) ❌ | Do it! / 백준 11724 | 이어진 묶음 수 → 안 간 노드에서 DFS 시작 횟수, 인접 리스트 | 논리 정답, `sys.setrecursionlimit` 추가 (책 풀이 방식) | 2026-11-27 |
 | [신기한 소수 찾기](problems/special-prime.md) ❌ | Do it! / 백준 2023 | 앞자리부터 모두 소수 → 한 자리씩 붙이는 DFS + 가지치기, 소수 판별 √n | `return True`를 for 밖으로 + √n (책 풀이 방식) | 2026-11-30 |
 | [친구 관계 파악하기](problems/abcde.md) | Do it! / 백준 13023 | 5명이 한 줄로 → 길이 5 경로 → 백트래킹 DFS (`visited` 되돌리기) | 정답 (책 풀이 방식) | 2026-12-01 |
+| [DFS와 BFS 프로그램](problems/dfs-and-bfs.md) ❌ | Do it! / 백준 1260 | 작은 번호부터 → 인접 리스트 정렬, DFS(재귀)·BFS(큐) 순서 | 논리 정답, `sys.setrecursionlimit` 추가 | 2026-12-01 |
