@@ -40,3 +40,4 @@
 | [친구 관계 파악하기](problems/abcde.md) | Do it! / 백준 13023 | 5명이 한 줄로 → 길이 5 경로 → 백트래킹 DFS (`visited` 되돌리기) | 정답 (책 풀이 방식) | 2026-12-01 |
 | [DFS와 BFS 프로그램](problems/dfs-and-bfs.md) ❌ | Do it! / 백준 1260 | 작은 번호부터 → 인접 리스트 정렬, DFS(재귀)·BFS(큐) 순서 | 논리 정답, `sys.setrecursionlimit` 추가 | 2026-12-01 |
 | [미로 탐색하기](problems/maze-search.md) | Do it! / 백준 2178 | 최소 칸 수 + 비용 같음 → BFS, `visited` 분리 | 정답 (책 풀이 방식) | 2026-12-02 |
+| [트리의 지름 구하기](problems/tree-diameter.md) 🔁 | Do it! / 백준 1167 | 트리에서 가장 먼 두 노드 → BFS 두 번 (아무 데서 가장 먼 노드 → 거기서 가장 먼 거리) | 정답, 원리 이해 부족 → 회독 필요 | 2026-12-03 |
