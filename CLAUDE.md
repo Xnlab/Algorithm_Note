@@ -23,3 +23,7 @@
 
 ## 4. 커밋 · 푸시
 커밋 메시지 형식: `Add <문제 이름> (<유형>)`
+
+커밋 작성자는 반드시 사용자 계정으로 한다 (GitHub 잔디 반영용). 커밋 전에 다음을 실행한다:
+`git config user.name "Xnlab" && git config user.email "83113444+Xnlab@users.noreply.github.com"`
+메시지 끝에는 `Co-authored-by: Claude <noreply@anthropic.com>` 한 줄을 남긴다.
