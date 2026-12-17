@@ -24,6 +24,7 @@
 | 2026-11-27 | [연결 요소의 개수 구하기](02-bfs-dfs/problems/connected-components.md) (백준 11724) | 시간·자원 초과 | 재귀 DFS인데 재귀 한도를 안 늘림 → 노드 1,000개 일렬에서 `RecursionError` | 재귀 DFS는 맨 위에 `sys.setrecursionlimit(10**6)` 습관처럼 |
 | 2026-11-30 | [신기한 소수 찾기](02-bfs-dfs/problems/special-prime.md) (백준 2023) | 구현 실수 | `return True`를 `for` 안에 둠 → 2로만 나눠 보고 소수 판정, 들여쓰기 5칸·8칸 혼용 | "전부 통과하면 True"는 반복이 끝난 뒤, 들여쓰기 4칸 통일, 소수 판별은 √n |
 | 2026-12-01 | [DFS와 BFS 프로그램](02-bfs-dfs/problems/dfs-and-bfs.md) (백준 1260) | 시간·자원 초과 | 재귀 DFS에 재귀 한도를 안 늘림 (연결 요소에 이어 두 번째) | 재귀 DFS를 쓰는 순간 맨 위에 `sys.setrecursionlimit(10**6)` |
+| 2026-12-17 | [수를 묶어서 최댓값 만들기](03-greedy/problems/tie-numbers.md) (백준 1744) | 구현 실수 | `range(N)`, 넣기 자리에 `get` (빈 큐에서 무한 대기), 음수 루프에서 `pluspq` 사용, `zero += 0` | 넣기 `put`/꺼내기 `get` 구분, 변수 이름 대소문자 확인, 음수 2개·0 포함 입력 직접 넣어 보기 |
 |  |  |  |  |  |
 
 ## 반복해서 나오는 실수 (3번 이상이면 여기로 올린다)
